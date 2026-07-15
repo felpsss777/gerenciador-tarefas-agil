@@ -1,0 +1,12 @@
+{
+  "name": "taskflow",
+  "version": "1.0.0",
+  "description": "Sistema web básico de gerenciamento de tarefas com metodologia Kanban.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "engines": {"node": ">=18"},
+  "license": "MIT"
+}
