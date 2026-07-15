@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaskFlow - Gestão Ágil</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div><h1>TaskFlow</h1><p>Gerenciamento ágil de tarefas</p></div><button id="novaTarefa">+ Nova tarefa</button></header>
+<main>
+  <section class="toolbar"><input id="busca" placeholder="Buscar tarefa..."><select id="filtroPrioridade"><option value="">Todas as prioridades</option><option>Alta</option><option>Média</option><option>Baixa</option></select></section>
+  <section class="board" id="board"></section>
+</main>
+<dialog id="modal">
+<form id="form">
+<h2 id="tituloModal">Nova tarefa</h2>
+<input type="hidden" id="id">
+<label>Título<input id="titulo" required maxlength="80"></label>
+<label>Descrição<textarea id="descricao" rows="4" maxlength="300"></textarea></label>
+<label>Prioridade<select id="prioridade"><option>Baixa</option><option selected>Média</option><option>Alta</option></select></label>
+<label>Status<select id="status"><option>A Fazer</option><option>Em Progresso</option><option>Concluído</option></select></label>
+<div class="actions"><button type="button" id="cancelar" class="secondary">Cancelar</button><button type="submit">Salvar</button></div>
+</form>
+</dialog>
+<script src="app.js"></script>
+</body>
+</html>
